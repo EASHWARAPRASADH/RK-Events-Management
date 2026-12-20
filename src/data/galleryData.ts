@@ -285,6 +285,51 @@ export const galleryItems: GalleryItem[] = [
         isVideo: true,
         image: '/rk-photos/Gallery/Corporate_Meetings/IMG/corporate_bridge26_photobooth_team.jpg' // Thumbnail
     },
+    // HPE Week Corporate Event
+    {
+        id: 277,
+        category: 'corporate',
+        image: '/rk-photos/Gallery/Corporate_Meetings/IMG/hpe_week_team_stage_showcase.jpg',
+        title: 'We Are HPE Week — Team Stage Showcase',
+        description: 'Employee stage showcase and interactive session on a custom LED backdrop wall for HPE Week'
+    },
+    {
+        id: 278,
+        category: 'corporate',
+        image: '/rk-photos/Gallery/Corporate_Meetings/IMG/hpe_week_recognition_awards.jpg',
+        title: 'HPE Global & India Recognition Awards',
+        description: 'Award recognition ceremony celebrating Global and India excellence on the HPE Week LED stage'
+    },
+    {
+        id: 279,
+        category: 'corporate',
+        image: '/rk-photos/Gallery/Corporate_Meetings/IMG/hpe_week_keynote_speaker.jpg',
+        title: 'HPE Week Keynote Session',
+        description: 'Keynote speaker address with full audio, line array sound, and audience seating management'
+    },
+    {
+        id: 280,
+        category: 'corporate',
+        image: '/rk-photos/Gallery/Corporate_Meetings/IMG/hpe_week_led_stage_audience.jpg',
+        title: 'HPE Week LED Stage & Audience Setup',
+        description: 'Full auditorium setup with synchronized LED display screens and branded stage design'
+    },
+    {
+        id: 281,
+        category: 'corporate',
+        image: '/rk-photos/Gallery/Corporate_Meetings/IMG/hpe_week_stage_performance.jpg',
+        title: 'HPE Week Group Stage Performance',
+        description: 'Team cultural performance and stage coordination during HPE Week corporate celebrations'
+    },
+    {
+        id: 282,
+        category: 'corporate',
+        video: '/rk-photos/Gallery/Corporate_Meetings/VID/hpe_week_venue_setup_walkthrough.mp4',
+        title: 'HPE Week Venue & Decor Walkthrough',
+        description: 'Complete corporate event walkthrough featuring floral rangoli, balloon backdrop, and LED stage setup',
+        isVideo: true,
+        image: '/rk-photos/Gallery/Corporate_Meetings/IMG/hpe_week_venue_setup_walkthrough_thumb.jpg'
+    },
 
 
     // Wedding Section - Multiple images
@@ -803,6 +848,80 @@ export const galleryItems: GalleryItem[] = [
         image: '/rk-photos/Gallery/Culturals/IMG/college_freshers_day_banner_svct.jpg',
         title: "Fresher's Day Celebration & Keynote",
         description: "Fresher's Day 2026 event management with prominent keynote speakers and dignitary stage at SVCT"
+    },
+    // Priyam International 5th Annual Day Celebration (6-12-2026)
+    {
+        id: 283,
+        category: 'cultural',
+        image: '/rk-photos/Gallery/Culturals/IMG/priyam_annual_day_stage_lighting.jpg',
+        title: 'Priyam International 5th Annual Day Stage',
+        description: 'Complete Annual Day stage setup with LED backdrop, lighting ceremony, and themed space decor'
+    },
+    {
+        id: 284,
+        category: 'cultural',
+        image: '/rk-photos/Gallery/Culturals/IMG/priyam_annual_day_classical_dance.jpg',
+        title: 'Classical Dance Performance — Annual Day',
+        description: 'Vibrant Bharatanatyam performance with custom LED stage backdrop and ambient lighting'
+    },
+    {
+        id: 285,
+        category: 'cultural',
+        image: '/rk-photos/Gallery/Culturals/IMG/priyam_annual_day_kids_performance.jpg',
+        title: 'Kids Group Stage Performance — Annual Day',
+        description: 'Students performing on stage with synchronized LED visuals at Priyam International Annual Day'
+    },
+    {
+        id: 286,
+        category: 'cultural',
+        image: '/rk-photos/Gallery/Culturals/IMG/priyam_annual_day_costume_group.jpg',
+        title: 'Traditional Costume Group — Annual Day',
+        description: 'Students and teachers in traditional mythological costumes on the Annual Day stage'
+    },
+    {
+        id: 287,
+        category: 'cultural',
+        video: '/rk-photos/Gallery/Culturals/VID/priyam_annual_day_bharatanatyam_trio.mp4',
+        title: 'Bharatanatyam Trio Dance — Annual Day',
+        description: 'Graceful classical dance trio performance during the 5th Annual Day celebration',
+        isVideo: true,
+        image: '/rk-photos/Gallery/Culturals/IMG/priyam_annual_day_bharatanatyam_trio_thumb.jpg'
+    },
+    {
+        id: 288,
+        category: 'cultural',
+        video: '/rk-photos/Gallery/Culturals/VID/priyam_annual_day_duet_dance.mp4',
+        title: 'Classical Duet Dance — Annual Day',
+        description: 'Vibrant classical duet performance with glowing mandala LED backdrop',
+        isVideo: true,
+        image: '/rk-photos/Gallery/Culturals/IMG/priyam_annual_day_duet_dance_thumb.jpg'
+    },
+    {
+        id: 289,
+        category: 'cultural',
+        video: '/rk-photos/Gallery/Culturals/VID/priyam_annual_day_mahabharatam_play.mp4',
+        title: 'Mahabharatam Stage Play — Annual Day',
+        description: 'Young students performing a theatrical Mahabharatam play with themed LED graphics',
+        isVideo: true,
+        image: '/rk-photos/Gallery/Culturals/IMG/priyam_annual_day_mahabharatam_play_thumb.jpg'
+    },
+    {
+        id: 290,
+        category: 'cultural',
+        video: '/rk-photos/Gallery/Culturals/VID/priyam_annual_day_jungle_dance.mp4',
+        title: 'Jungle Theme Kids Dance — Annual Day',
+        description: 'Energetic jungle-themed dance performance by kids with wildlife LED backdrop',
+        isVideo: true,
+        image: '/rk-photos/Gallery/Culturals/IMG/priyam_annual_day_jungle_dance_thumb.jpg'
+    },
+    {
+        id: 291,
+        category: 'cultural',
+        video: '/rk-photos/Gallery/Culturals/VID/priyam_annual_day_stage_setup.mp4',
+        title: '5th Annual Day Stage & LED Setup',
+        description: 'Full stage showcase featuring LED wall, stage lighting, and space-themed decor at Priyam International',
+        isVideo: true,
+        image: '/rk-photos/Gallery/Culturals/IMG/priyam_annual_day_stage_setup_thumb.jpg'
     },
     {
         id: 57,

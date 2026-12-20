@@ -26,7 +26,9 @@ const EventGalleryModal: React.FC<EventGalleryModalProps> = ({ isOpen, onClose, 
       case 'Corporate Event':
       case 'Corporate':
         return [
-          { id: 1, url: '/rk-photos/Gallery/Corporate_Meetings/IMG/corporate_bridge26_main_stage.jpg', title: "Bridge'26 Main Conference Stage", event_name: 'Corporate Summit', description: 'Ultra-wide LED stage backdrop, audio line arrays, and sponsor branding' },
+          { id: 1, url: '/rk-photos/Gallery/Corporate_Meetings/IMG/hpe_week_recognition_awards.jpg', title: 'HPE Global & India Recognition Awards', event_name: 'Corporate Event', description: 'Award recognition ceremony celebrating Global and India excellence on the HPE Week LED stage' },
+          { id: 2, url: '/rk-photos/Gallery/Corporate_Meetings/IMG/hpe_week_keynote_speaker.jpg', title: 'We Are HPE Week Keynote', event_name: 'Corporate Summit', description: 'Keynote speaker address with full audio, line array sound, and audience management' },
+          { id: 3, url: '/rk-photos/Gallery/Corporate_Meetings/IMG/corporate_bridge26_main_stage.jpg', title: "Bridge'26 Main Conference Stage", event_name: 'Corporate Summit', description: 'Ultra-wide LED stage backdrop, audio line arrays, and sponsor branding' },
           { id: 2, url: '/rk-photos/Gallery/Corporate_Meetings/IMG/corporate_mou_exchange_stage.jpg', title: 'MoU Exchange Stage Setup', event_name: 'MoU Signing Ceremony', description: 'Grand corporate stage and VIP seating setup for ICT Academy MoU Exchange' },
           { id: 3, url: '/rk-photos/Gallery/Corporate_Meetings/IMG/corporate_bridge26_photobooth_setup.jpg', title: "Bridge'26 Photo Booth & 3D Logo", event_name: 'Photo Booth', description: 'Illuminated 3D brand logo table with custom sponsor media wall' },
           { id: 4, url: '/rk-photos/Gallery/Corporate_Meetings/IMG/corporate_bridge26_conference_hall.jpg', title: 'Conference Hall Management', event_name: 'Annual Conference', description: 'Complete conference hall setup with truss lighting and theater seating' },
@@ -85,7 +87,9 @@ const EventGalleryModal: React.FC<EventGalleryModalProps> = ({ isOpen, onClose, 
       case 'College Culturals and School Annual Day':
       case 'Culturals':
         return [
-          { id: 1, url: '/rk-photos/Gallery/Culturals/IMG/college_freshers_day_stage_svct.jpg', title: 'College Day & Culturals Stage', event_name: 'College Culturals', description: 'Grand college auditorium stage setup with LED backdrop, audio system, and floral decor' },
+          { id: 1, url: '/rk-photos/Gallery/Culturals/IMG/priyam_annual_day_stage_lighting.jpg', title: 'Priyam International 5th Annual Day', event_name: 'School Annual Day', description: 'Annual Day stage setup with LED backdrop, lighting ceremony, and space-themed decor' },
+          { id: 2, url: '/rk-photos/Gallery/Culturals/IMG/priyam_annual_day_classical_dance.jpg', title: 'Classical Dance Performance', event_name: 'School Annual Day', description: 'Vibrant Bharatanatyam performance with custom LED stage backdrop' },
+          { id: 3, url: '/rk-photos/Gallery/Culturals/IMG/college_freshers_day_stage_svct.jpg', title: 'College Day & Culturals Stage', event_name: 'College Culturals', description: 'Grand college auditorium stage setup with LED backdrop, audio system, and floral decor' },
           { id: 2, url: '/rk-photos/Gallery/Culturals/IMG/college_freshers_day_banner_svct.jpg', title: "Fresher's Day Celebration", event_name: "College Fresher's Day", description: "Fresher's Day event management with keynote speakers and stage arrangement" },
           { id: 3, url: '/rk-photos/Gallery/Culturals/IMG/School.jpeg', title: 'School Cultural Program', event_name: 'School Event', description: 'School cultural events and educational programs' },
           { id: 4, url: '/rk-photos/Gallery/Culturals/IMG/SchoolAnual Day.jpeg', title: 'School Annual Day', event_name: 'Annual Celebration', description: 'Grand school annual day with cultural programs' },
@@ -133,10 +137,35 @@ const EventGalleryModal: React.FC<EventGalleryModalProps> = ({ isOpen, onClose, 
         return [
           {
             id: 1,
+            url: '/rk-photos/Gallery/Corporate_Meetings/VID/hpe_week_venue_setup_walkthrough.mp4',
+            title: 'HPE Week Venue & Decor Walkthrough',
+            event_name: 'Corporate Event',
+            description: 'Complete walkthrough featuring floral rangoli, balloon backdrop, and LED stage setup'
+          },
+          {
+            id: 2,
             url: '/rk-photos/Gallery/Corporate_Meetings/VID/corporate_bridge26_event_reel.mp4',
             title: "MoU Exchange & Bridge'26 Puducherry Highlights",
             event_name: 'Corporate Summit',
             description: 'Grand MoU exchange and industrial conference highlights'
+          }
+        ];
+      case 'College Culturals and School Annual Day':
+      case 'Culturals':
+        return [
+          {
+            id: 1,
+            url: '/rk-photos/Gallery/Culturals/VID/priyam_annual_day_bharatanatyam_trio.mp4',
+            title: 'Bharatanatyam Trio — 5th Annual Day',
+            event_name: 'School Annual Day',
+            description: 'Graceful classical dance trio performance at Priyam International Annual Day'
+          },
+          {
+            id: 2,
+            url: '/rk-photos/Gallery/Culturals/VID/priyam_annual_day_duet_dance.mp4',
+            title: 'Classical Duet Dance — Annual Day',
+            event_name: 'School Annual Day',
+            description: 'Vibrant classical duet performance with glowing mandala LED backdrop'
           }
         ];
       case 'Weddings':
